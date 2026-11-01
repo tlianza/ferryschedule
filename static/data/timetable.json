@@ -114,8 +114,8 @@
         "Name": "LSSF:N :Weekday",
         "frameValidityConditions": {
           "AvailabilityCondition": {
-            "FromDate": "2026-09-14T00:00:00-07:00",
-            "ToDate": "2026-12-11T23:59:00-07:00",
+            "FromDate": "2026-09-14T00:00:00-08:00",
+            "ToDate": "2026-12-11T23:59:00-08:00",
             "dayTypes": {
               "DayTypeRef": {}
             }
@@ -786,8 +786,8 @@
         "Name": "LSSF:N :Weekend",
         "frameValidityConditions": {
           "AvailabilityCondition": {
-            "FromDate": "2026-09-13T00:00:00-07:00",
-            "ToDate": "2026-12-12T23:59:00-07:00",
+            "FromDate": "2026-09-13T00:00:00-08:00",
+            "ToDate": "2026-12-12T23:59:00-08:00",
             "dayTypes": {
               "DayTypeRef": {}
             }
@@ -1130,8 +1130,8 @@
         "Name": "LSSF:S :Weekday",
         "frameValidityConditions": {
           "AvailabilityCondition": {
-            "FromDate": "2026-09-14T00:00:00-07:00",
-            "ToDate": "2026-12-11T23:59:00-07:00",
+            "FromDate": "2026-09-14T00:00:00-08:00",
+            "ToDate": "2026-12-11T23:59:00-08:00",
             "dayTypes": {
               "DayTypeRef": {}
             }
@@ -1802,8 +1802,8 @@
         "Name": "LSSF:S :Weekend",
         "frameValidityConditions": {
           "AvailabilityCondition": {
-            "FromDate": "2026-09-13T00:00:00-07:00",
-            "ToDate": "2026-12-12T23:59:00-07:00",
+            "FromDate": "2026-09-13T00:00:00-08:00",
+            "ToDate": "2026-12-12T23:59:00-08:00",
             "dayTypes": {
               "DayTypeRef": {}
             }
