@@ -6,10 +6,2101 @@
           "DayTypeRef": null
         }
       },
-      "dayTypes": ""
+      "dayTypes": {
+        "DayType": [
+          {
+            "Name": "Weekend",
+            "properties": {
+              "PropertyOfDay": {
+                "DaysOfWeek": "Saturday Sunday "
+              }
+            }
+          },
+          {
+            "Name": "Weekday",
+            "properties": {
+              "PropertyOfDay": {
+                "DaysOfWeek": "Monday Tuesday Wednesday Thursday Friday "
+              }
+            }
+          }
+        ]
+      }
     },
     "ServiceFrame": {
-      "routes": ""
-    }
+      "routes": {
+        "Route": [
+          {
+            "DirectionRef": {},
+            "LineRef": {},
+            "Name": "LSSF:N :Weekday",
+            "pointsInSequence": {
+              "PointOnRoute": [
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                },
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "DirectionRef": {},
+            "LineRef": {},
+            "Name": "LSSF:N :Weekend",
+            "pointsInSequence": {
+              "PointOnRoute": [
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                },
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "DirectionRef": {},
+            "LineRef": {},
+            "Name": "LSSF:S :Weekday",
+            "pointsInSequence": {
+              "PointOnRoute": [
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                },
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "DirectionRef": {},
+            "LineRef": {},
+            "Name": "LSSF:S :Weekend",
+            "pointsInSequence": {
+              "PointOnRoute": [
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                },
+                {
+                  "PointRef": {
+                    "type": "ScheduledStopPointRefStructure"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "TimetableFrame": [
+      {
+        "Name": "LSSF:N :Weekday",
+        "frameValidityConditions": {
+          "AvailabilityCondition": {
+            "FromDate": "2026-12-14T00:00:00-08:00",
+            "ToDate": "2027-01-08T23:59:00-08:00",
+            "dayTypes": {
+              "DayTypeRef": {}
+            }
+          }
+        },
+        "vehicleJourneys": {
+          "ServiceJourney": [
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524033",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "06:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "06:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524034",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524035",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "08:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "08:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "08:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "08:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524036",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "08:40:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "08:40:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "09:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "09:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524037",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "09:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "09:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524038",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:10:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:10:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524039",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "11:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "11:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "12:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "12:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524040",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "12:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "12:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "13:10:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "13:10:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524041",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "13:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "13:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:20:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:20:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524042",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:55:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:55:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524043",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "16:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "16:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524044",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "16:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "16:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524045",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524046",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524047",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:55:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:55:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "19:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "19:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524048",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "20:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "20:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "20:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "20:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Name": "LSSF:N :Weekend",
+        "frameValidityConditions": {
+          "AvailabilityCondition": {
+            "FromDate": "2026-12-13T00:00:00-08:00",
+            "ToDate": "2027-01-09T23:59:00-08:00",
+            "dayTypes": {
+              "DayTypeRef": {}
+            }
+          }
+        },
+        "vehicleJourneys": {
+          "ServiceJourney": [
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524076",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "11:20:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "11:20:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524077",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "12:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "12:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "12:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "12:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524078",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524079",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "16:20:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "16:20:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524080",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524081",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:55:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:55:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524082",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "19:20:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "19:20:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524083",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "19:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "19:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "20:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "20:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Name": "LSSF:S :Weekday",
+        "frameValidityConditions": {
+          "AvailabilityCondition": {
+            "FromDate": "2026-12-14T00:00:00-08:00",
+            "ToDate": "2027-01-08T23:59:00-08:00",
+            "dayTypes": {
+              "DayTypeRef": {}
+            }
+          }
+        },
+        "vehicleJourneys": {
+          "ServiceJourney": [
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524017",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "05:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "05:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "06:20:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "06:20:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524018",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "06:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "06:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524019",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524020",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "07:55:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "07:55:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "08:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "08:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524021",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "08:40:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "08:40:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "09:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "09:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524022",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "09:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "09:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524023",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:10:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:10:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524024",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "11:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "11:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "12:25:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "12:25:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524025",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "13:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "13:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "13:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "13:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524026",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:10:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:10:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524027",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:40:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:40:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524028",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "16:20:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "16:20:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524029",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "16:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "16:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:10:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:10:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524030",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524031",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:10:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:10:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:45:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:45:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524032",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "19:15:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "19:15:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "19:50:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "19:50:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Name": "LSSF:S :Weekend",
+        "frameValidityConditions": {
+          "AvailabilityCondition": {
+            "FromDate": "2026-12-13T00:00:00-08:00",
+            "ToDate": "2027-01-09T23:59:00-08:00",
+            "dayTypes": {
+              "DayTypeRef": {}
+            }
+          }
+        },
+        "vehicleJourneys": {
+          "ServiceJourney": [
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524069",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "09:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "09:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "09:55:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "09:55:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524070",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "10:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "10:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524072",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "11:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "11:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "12:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "12:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524073",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "13:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "13:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "14:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "14:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524074",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "15:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "15:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524071",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "16:30:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "16:30:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "17:05:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "17:05:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            },
+            {
+              "JourneyPatternView": {
+                "DirectionRef": {},
+                "RouteRef": {}
+              },
+              "SiriVehicleJourneyRef": "9524075",
+              "calls": {
+                "Call": [
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:00:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "1"
+                  },
+                  {
+                    "Arrival": {
+                      "DaysOffset": "0",
+                      "Time": "18:35:00"
+                    },
+                    "Departure": {
+                      "DaysOffset": "0",
+                      "Time": "18:35:00"
+                    },
+                    "DestinationDisplayView": {
+                      "Name": ""
+                    },
+                    "ScheduledStopPointRef": {},
+                    "order": "2"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }
